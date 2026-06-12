@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Defense</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            display: flex;
+        }
+        
+        .about-container {
+            display: flex;
+            width: 100%;
+            min-height: 100vh;
+            height: auto;
+            overflow: hidden;
+        }
+        
+        .image-container {
+            width: 50%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            overflow: hidden;
+            padding: 0;
+        }
+        
+        .about-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+        }
+        
+        .about-image:hover {
+            transform: scale(1.02);
+        }
+        
+        .content-section {
+            width: 100%;
+            max-width: 800px;
+            text-align: left;
+            margin: 0;
+            padding: 20px 0;
+        }
+        
+        .content-section h2 {
+            color: #2c3e50;
+            margin: 30px 0 15px 0;
+            font-size: 2rem;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        
+        .content-section h3 {
+            color: #34495e;
+            margin-top: 20px;
+            font-size: 1.4rem;
+        }
+        
+        .content-section p {
+            color: #2c3e50;
+            line-height: 1.7;
+            margin: 12px 0;
+            font-size: 1.05rem;
+        }
+        
+        .content-section ul {
+            padding-left: 20px;
+        }
+        
+        .content-section li {
+            margin: 10px 0;
+            color: #2c3e50;
+            line-height: 1.6;
+            font-size: 1.05rem;
+        }
+        
+        .version-info {
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+        
+        .content {
+            width: 50%;
+            margin-left: 50%;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            background: #ffffff;
+            min-height: 100vh;
+        }
+        
+        h1 {
+            font-size: 4.5rem;
+            font-weight: 900;
+            margin: 0 0 20px 0;
+            color: #2c3e50;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            line-height: 1.1;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            text-align: left;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: #3a7bd5;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .back-btn:hover {
+            background: #00d2ff;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="about-container">
+        <div class="image-container">
+            <img src="about.png" alt="About Cyber Defense" class="about-image">
+        </div>
+        <div class="content">
+        <h1><span style="color: #1a237e; position: relative; padding-left: 20px;">
+            <span style="position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: #1a237e; border-radius: 3px;"></span>Cyber</span> 
+            <span style="color: #ff3b30;">Defense</span>
+        </h1>
+        <div class="content-section">
+            <h2>What is Cyber Defense?</h2>
+            <p>Cyber defense refers to the practice of protecting systems, networks, and data from digital attacks. It involves implementing security measures to prevent, detect, and respond to cyber threats, ensuring the confidentiality, integrity, and availability of information.</p>
+            
+            <h2>How It Works</h2>
+            <p>Our cyber defense system employs advanced algorithms and machine learning to:</p>
+            <ul>
+                <li>Monitor network traffic in real-time</li>
+                <li>Detect and block malicious activities</li>
+                <li>Analyze patterns to identify potential threats</li>
+                <li>Provide instant alerts and automated responses</li>
+                <li>Continuously learn and adapt to new threats</li>
+            </ul>
+
+            <h2>Impact of Cyber Defense</h2>
+            <p>Effective cyber defense is crucial for:</p>
+            <ul>
+                <li>Protecting sensitive personal and business data</li>
+                <li>Preventing financial losses from cyber attacks</li>
+                <li>Maintaining business continuity and reputation</li>
+                <li>Ensuring compliance with data protection regulations</li>
+                <li>Safeguarding national security infrastructure</li>
+            </ul>
+
+            <h2>Understanding Cyber Threats</h2>
+            <h3>Phishing</h3>
+            <p>Deceptive attempts to steal sensitive information by disguising as trustworthy entities in electronic communications.</p>
+            
+            <h3>Malware</h3>
+            <p>Malicious software designed to damage, disrupt, or gain unauthorized access to computer systems.</p>
+            
+            <h3>Ransomware</h3>
+            <p>Malware that encrypts a victim's files, with the attacker demanding payment to restore access.</p>
+
+            <h3>DDoS Attacks</h3>
+            <p>Overwhelming a target system with traffic from multiple sources to make it unavailable to users.</p>
+
+            <div class="version-info">
+                <p><strong>Version:</strong> 2.1.0</p>
+                <p><strong>Last Updated:</strong> November 2023</p>
+            </div>
+        </div>
+        <button class="back-btn" id="backToHome">Back to Home</button>
+        <script>
+            document.getElementById('backToHome').addEventListener('click', function() {
+                window.location.href = 'home.html';
+            });
+        </script>
+    </div>
+    </div>
+</body>
+</html>

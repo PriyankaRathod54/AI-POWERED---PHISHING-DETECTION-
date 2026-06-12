@@ -1,0 +1,16 @@
+This file represents a suspicious installer.
+Filename: secure_installer.msi
+File type: Windows Installer
+Size: 15.8 MB
+WARNING: Installer package from unknown source
+Risk Level: High
+Risk Indicators:
+- Installer format
+- Security-related name (suspicious)
+- Large file size
+Recommendations:
+- Only install from trusted sources
+- Verify publisher signature
+- Scan with antivirus
+- Review installation prompts carefully
+

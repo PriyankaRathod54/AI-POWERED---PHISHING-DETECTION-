@@ -1,0 +1,11 @@
+This file represents a suspicious executable.
+Filename: invoice_scan.exe
+File type: Executable
+Size: 2.8 MB
+WARNING: Executable file with suspicious name pattern
+Risk Level: High
+Recommendations:
+- Do not run executables from unknown sources
+- Scan with antivirus before opening
+- Verify sender before downloading
+

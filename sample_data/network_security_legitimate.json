@@ -1,0 +1,93 @@
+[
+  {
+    "target": "8.8.8.8",
+    "type": "IP Address",
+    "description": "Google Public DNS",
+    "status": "Legitimate"
+  },
+  {
+    "target": "1.1.1.1",
+    "type": "IP Address",
+    "description": "Cloudflare DNS",
+    "status": "Legitimate"
+  },
+  {
+    "target": "208.67.222.222",
+    "type": "IP Address",
+    "description": "OpenDNS",
+    "status": "Legitimate"
+  },
+  {
+    "target": "google.com",
+    "type": "Domain",
+    "description": "Google main domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "microsoft.com",
+    "type": "Domain",
+    "description": "Microsoft official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "amazon.com",
+    "type": "Domain",
+    "description": "Amazon official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "github.com",
+    "type": "Domain",
+    "description": "GitHub official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "stackoverflow.com",
+    "type": "Domain",
+    "description": "Stack Overflow official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "paypal.com",
+    "type": "Domain",
+    "description": "PayPal official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "192.168.1.1",
+    "type": "IP Address",
+    "description": "Common router gateway",
+    "status": "Legitimate"
+  },
+  {
+    "target": "apple.com",
+    "type": "Domain",
+    "description": "Apple official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "facebook.com",
+    "type": "Domain",
+    "description": "Facebook official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "twitter.com",
+    "type": "Domain",
+    "description": "Twitter official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "linkedin.com",
+    "type": "Domain",
+    "description": "LinkedIn official domain",
+    "status": "Legitimate"
+  },
+  {
+    "target": "netflix.com",
+    "type": "Domain",
+    "description": "Netflix official domain",
+    "status": "Legitimate"
+  }
+]
+

@@ -1,0 +1,19 @@
+APK File Information
+Package: com.google.android.gms
+App Name: Google Play Services
+Version: 23.50.14
+Developer: Google LLC
+File Size: 45.2 MB
+Status: Legitimate
+Risk Score: 95/100
+
+Permissions:
+- INTERNET
+- ACCESS_NETWORK_STATE
+
+Analysis:
+- Properly signed by Google
+- No suspicious permissions
+- Legitimate developer
+- Safe to install
+

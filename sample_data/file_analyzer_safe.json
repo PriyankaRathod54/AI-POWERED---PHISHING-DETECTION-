@@ -1,0 +1,93 @@
+[
+  {
+    "filename": "document.pdf",
+    "file_type": "PDF Document",
+    "size_mb": 2.5,
+    "description": "Standard PDF document"
+  },
+  {
+    "filename": "presentation.pptx",
+    "file_type": "PowerPoint Presentation",
+    "size_mb": 5.2,
+    "description": "Office presentation file"
+  },
+  {
+    "filename": "spreadsheet.xlsx",
+    "file_type": "Excel Spreadsheet",
+    "size_mb": 1.8,
+    "description": "Excel workbook"
+  },
+  {
+    "filename": "image.jpg",
+    "file_type": "JPEG Image",
+    "size_mb": 3.4,
+    "description": "Standard image file"
+  },
+  {
+    "filename": "archive.zip",
+    "file_type": "ZIP Archive",
+    "size_mb": 10.5,
+    "description": "Compressed archive"
+  },
+  {
+    "filename": "video.mp4",
+    "file_type": "MP4 Video",
+    "size_mb": 45.2,
+    "description": "Video file"
+  },
+  {
+    "filename": "audio.mp3",
+    "file_type": "MP3 Audio",
+    "size_mb": 4.1,
+    "description": "Audio file"
+  },
+  {
+    "filename": "text.txt",
+    "file_type": "Text Document",
+    "size_mb": 0.1,
+    "description": "Plain text file"
+  },
+  {
+    "filename": "code.py",
+    "file_type": "Python Script",
+    "size_mb": 0.05,
+    "description": "Python source code"
+  },
+  {
+    "filename": "readme.md",
+    "file_type": "Markdown",
+    "size_mb": 0.02,
+    "description": "Markdown documentation"
+  },
+  {
+    "filename": "config.json",
+    "file_type": "JSON",
+    "size_mb": 0.01,
+    "description": "Configuration file"
+  },
+  {
+    "filename": "stylesheet.css",
+    "file_type": "CSS",
+    "size_mb": 0.08,
+    "description": "Stylesheet file"
+  },
+  {
+    "filename": "script.js",
+    "file_type": "JavaScript",
+    "size_mb": 0.15,
+    "description": "JavaScript source code"
+  },
+  {
+    "filename": "database.db",
+    "file_type": "Database",
+    "size_mb": 12.3,
+    "description": "SQLite database"
+  },
+  {
+    "filename": "certificate.pem",
+    "file_type": "Certificate",
+    "size_mb": 0.003,
+    "description": "SSL certificate"
+  }
+]
+

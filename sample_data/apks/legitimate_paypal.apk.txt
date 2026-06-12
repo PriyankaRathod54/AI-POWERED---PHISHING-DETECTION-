@@ -1,0 +1,20 @@
+APK File Information
+Package: com.paypal.android.p2pmobile
+App Name: PayPal
+Version: 8.45.0
+Developer: PayPal Mobile
+File Size: 48.7 MB
+Status: Legitimate
+Risk Score: 94/100
+
+Permissions:
+- INTERNET
+- ACCESS_NETWORK_STATE
+- READ_PHONE_STATE
+
+Analysis:
+- Properly signed by PayPal
+- Secure payment app
+- Legitimate developer
+- Safe to install
+

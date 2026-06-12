@@ -1,0 +1,20 @@
+APK File Information
+Package: com.spotify.music
+App Name: Spotify
+Version: 8.8.96.123
+Developer: Spotify AB
+File Size: 65.3 MB
+Status: Legitimate
+Risk Score: 92/100
+
+Permissions:
+- INTERNET
+- ACCESS_NETWORK_STATE
+- WAKE_LOCK
+
+Analysis:
+- Properly signed by Spotify
+- Normal permissions for music app
+- Legitimate developer
+- Safe to install
+

@@ -1,0 +1,108 @@
+[
+  {
+    "filename": "invoice_scan.exe",
+    "file_type": "Executable",
+    "size_mb": 2.8,
+    "description": "Executable file with suspicious name",
+    "risk_indicators": ["Executable format", "Invoice-related name"]
+  },
+  {
+    "filename": "update_required.bat",
+    "file_type": "Batch Script",
+    "size_mb": 0.05,
+    "description": "Batch script file",
+    "risk_indicators": ["Batch script", "Update-related name"]
+  },
+  {
+    "filename": "important_document.scr",
+    "file_type": "Screensaver",
+    "size_mb": 1.2,
+    "description": "Screensaver file (often used for malware)",
+    "risk_indicators": ["Screensaver format", "Document-related name"]
+  },
+  {
+    "filename": "receipt.pdf.exe",
+    "file_type": "Executable",
+    "size_mb": 3.5,
+    "description": "Double extension executable",
+    "risk_indicators": ["Double extension", "PDF disguise"]
+  },
+  {
+    "filename": "download_now.vbs",
+    "file_type": "VBScript",
+    "size_mb": 0.08,
+    "description": "VBScript file",
+    "risk_indicators": ["VBScript", "Urgent language"]
+  },
+  {
+    "filename": "secure_installer.msi",
+    "file_type": "Windows Installer",
+    "size_mb": 15.8,
+    "description": "Installer package",
+    "risk_indicators": ["Installer format", "Security-related name"]
+  },
+  {
+    "filename": "bank_statement.jar",
+    "file_type": "Java Archive",
+    "size_mb": 2.1,
+    "description": "Java archive file",
+    "risk_indicators": ["JAR format", "Bank-related name"]
+  },
+  {
+    "filename": "payment_confirmation.cmd",
+    "file_type": "Command Script",
+    "size_mb": 0.06,
+    "description": "Command script",
+    "risk_indicators": ["Command script", "Payment-related name"]
+  },
+  {
+    "filename": "urgent_action.dll",
+    "file_type": "Dynamic Link Library",
+    "size_mb": 0.9,
+    "description": "DLL file",
+    "risk_indicators": ["DLL format", "Urgent language"]
+  },
+  {
+    "filename": "verify_account.pif",
+    "file_type": "Program Information",
+    "size_mb": 1.5,
+    "description": "PIF file (can execute code)",
+    "risk_indicators": ["PIF format", "Verification-related name"]
+  },
+  {
+    "filename": "special_offer.com",
+    "file_type": "COM Executable",
+    "size_mb": 0.12,
+    "description": "COM executable",
+    "risk_indicators": ["COM format", "Offer-related name"]
+  },
+  {
+    "filename": "click_here.scr",
+    "file_type": "Screensaver",
+    "size_mb": 0.8,
+    "description": "Screensaver with suspicious name",
+    "risk_indicators": ["Screensaver format", "Click-related name"]
+  },
+  {
+    "filename": "limited_time.exe",
+    "file_type": "Executable",
+    "size_mb": 2.3,
+    "description": "Executable with urgency",
+    "risk_indicators": ["Executable format", "Urgency language"]
+  },
+  {
+    "filename": "account_update.bat",
+    "file_type": "Batch Script",
+    "size_mb": 0.04,
+    "description": "Batch script for account update",
+    "risk_indicators": ["Batch script", "Account-related name"]
+  },
+  {
+    "filename": "security_patch.vbs",
+    "file_type": "VBScript",
+    "size_mb": 0.09,
+    "description": "VBScript security patch",
+    "risk_indicators": ["VBScript", "Security-related name"]
+  }
+]
+

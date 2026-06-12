@@ -1,0 +1,12 @@
+This file represents a double extension executable.
+Filename: receipt.pdf.exe
+File type: Executable (disguised as PDF)
+Size: 3.5 MB
+WARNING: Double extension - file is executable, not PDF
+Risk Level: Very High
+Recommendations:
+- This is a common malware technique
+- File appears to be PDF but is actually executable
+- Do not open this file
+- Delete immediately
+

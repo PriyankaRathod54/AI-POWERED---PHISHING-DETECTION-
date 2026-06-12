@@ -1,0 +1,11 @@
+This is a sample ZIP archive file.
+Contains: Documents, images, text files
+File type: ZIP Archive
+Size: 10.5 MB
+Status: Safe
+Contents verified: No executables detected
+Recommendations:
+- Safe to extract
+- Scan contents after extraction
+- Verify source before opening
+

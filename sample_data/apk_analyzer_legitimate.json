@@ -1,0 +1,138 @@
+[
+  {
+    "package_name": "com.google.android.gms",
+    "app_name": "Google Play Services",
+    "version": "23.50.14",
+    "developer": "Google LLC",
+    "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+    "status": "Legitimate",
+    "risk_score": 95
+  },
+  {
+    "package_name": "com.whatsapp",
+    "app_name": "WhatsApp",
+    "version": "2.23.25.84",
+    "developer": "WhatsApp Inc.",
+    "permissions": ["INTERNET", "READ_CONTACTS", "SEND_SMS"],
+    "status": "Legitimate",
+    "risk_score": 90
+  },
+  {
+    "package_name": "com.spotify.music",
+    "app_name": "Spotify",
+    "version": "8.8.96.123",
+    "developer": "Spotify AB",
+    "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+    "status": "Legitimate",
+    "risk_score": 92
+  },
+  {
+    "package_name": "com.netflix.mediaclient",
+    "app_name": "Netflix",
+    "version": "8.95.0",
+    "developer": "Netflix, Inc.",
+    "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+    "status": "Legitimate",
+    "risk_score": 93
+  },
+  {
+    "package_name": "com.uber.app",
+    "app_name": "Uber",
+    "version": "4.500.10000",
+    "developer": "Uber Technologies, Inc.",
+    "permissions": ["INTERNET", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
+    "status": "Legitimate",
+    "risk_score": 88
+  },
+  {
+    "package_name": "com.instagram.android",
+    "app_name": "Instagram",
+    "version": "300.0.0.30.107",
+    "developer": "Instagram",
+    "permissions": ["INTERNET", "CAMERA", "READ_EXTERNAL_STORAGE"],
+    "status": "Legitimate",
+    "risk_score": 91
+  },
+  {
+    "package_name": "com.twitter.android",
+    "app_name": "Twitter",
+    "version": "10.10.0",
+    "developer": "Twitter, Inc.",
+    "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+    "status": "Legitimate",
+    "risk_score": 89
+  },
+  {
+    "package_name": "com.linkedin.android",
+    "app_name": "LinkedIn",
+    "version": "4.1.900",
+    "developer": "LinkedIn Corporation",
+    "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+    "status": "Legitimate",
+    "risk_score": 90
+  },
+  {
+    "package_name": "com.amazon.mShop.android.shopping",
+    "app_name": "Amazon Shopping",
+    "version": "24.15.0.300",
+    "developer": "Amazon Mobile LLC",
+    "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+    "status": "Legitimate",
+    "risk_score": 92
+  },
+  {
+    "package_name": "com.paypal.android.p2pmobile",
+    "app_name": "PayPal",
+    "version": "8.45.0",
+    "developer": "PayPal Mobile",
+    "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+    "status": "Legitimate",
+    "risk_score": 94
+  },
+  {
+    "package_name": "com.microsoft.office.officehubrow",
+    "app_name": "Microsoft Office",
+    "version": "16.0.16731.20162",
+    "developer": "Microsoft Corporation",
+    "permissions": ["INTERNET", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"],
+    "status": "Legitimate",
+    "risk_score": 93
+  },
+  {
+    "package_name": "com.adobe.reader",
+    "app_name": "Adobe Acrobat Reader",
+    "version": "23.008.20470",
+    "developer": "Adobe",
+    "permissions": ["INTERNET", "READ_EXTERNAL_STORAGE"],
+    "status": "Legitimate",
+    "risk_score": 91
+  },
+  {
+    "package_name": "com.dropbox.android",
+    "app_name": "Dropbox",
+    "version": "365.1.1",
+    "developer": "Dropbox, Inc.",
+    "permissions": ["INTERNET", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"],
+    "status": "Legitimate",
+    "risk_score": 90
+  },
+  {
+    "package_name": "com.slack",
+    "app_name": "Slack",
+    "version": "23.12.10.0",
+    "developer": "Slack Technologies, Inc.",
+    "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"],
+    "status": "Legitimate",
+    "risk_score": 92
+  },
+  {
+    "package_name": "com.zoom.videomeetings",
+    "app_name": "Zoom",
+    "version": "5.17.10.3426",
+    "developer": "Zoom Video Communications, Inc.",
+    "permissions": ["INTERNET", "CAMERA", "RECORD_AUDIO"],
+    "status": "Legitimate",
+    "risk_score": 89
+  }
+]
+

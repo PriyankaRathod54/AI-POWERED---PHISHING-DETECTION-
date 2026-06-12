@@ -1,0 +1,22 @@
+APK File Information
+Package: com.whatsapp
+App Name: WhatsApp
+Version: 2.23.25.84
+Developer: WhatsApp Inc.
+File Size: 78.5 MB
+Status: Legitimate
+Risk Score: 90/100
+
+Permissions:
+- INTERNET
+- READ_CONTACTS
+- SEND_SMS
+- CAMERA
+- RECORD_AUDIO
+
+Analysis:
+- Properly signed by WhatsApp
+- Normal permissions for messaging app
+- Legitimate developer
+- Safe to install
+

@@ -1,0 +1,7 @@
+This is a sample PDF document content.
+It contains safe, legitimate information.
+No malicious content detected.
+File type: PDF Document
+Size: 2.5 MB
+Status: Safe
+

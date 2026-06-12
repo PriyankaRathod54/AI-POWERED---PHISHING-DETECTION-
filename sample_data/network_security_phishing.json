@@ -1,0 +1,108 @@
+[
+  {
+    "target": "192.168.1.100",
+    "type": "IP Address",
+    "description": "Suspicious internal IP with open ports",
+    "status": "Phishing/Malware",
+    "risk_indicators": ["Multiple open ports", "Unusual traffic patterns"]
+  },
+  {
+    "target": "paypa1-security.com",
+    "type": "Domain",
+    "description": "PayPal phishing domain (typosquatting)",
+    "status": "Phishing",
+    "risk_indicators": ["Typosquatting", "PayPal impersonation"]
+  },
+  {
+    "target": "microsoft-support.tk",
+    "type": "Domain",
+    "description": "Fake Microsoft support domain",
+    "status": "Phishing",
+    "risk_indicators": ["Free TLD", "Microsoft impersonation"]
+  },
+  {
+    "target": "amaz0n-deals.cf",
+    "type": "Domain",
+    "description": "Fake Amazon deals domain",
+    "status": "Phishing",
+    "risk_indicators": ["Typosquatting", "Amazon impersonation"]
+  },
+  {
+    "target": "123.45.67.89",
+    "type": "IP Address",
+    "description": "Suspicious external IP",
+    "status": "Malware",
+    "risk_indicators": ["Known malware host", "Multiple security flags"]
+  },
+  {
+    "target": "bank-verification.gq",
+    "type": "Domain",
+    "description": "Fake bank verification domain",
+    "status": "Phishing",
+    "risk_indicators": ["Free TLD", "Bank impersonation"]
+  },
+  {
+    "target": "apple-verify.cf",
+    "type": "Domain",
+    "description": "Fake Apple verification domain",
+    "status": "Phishing",
+    "risk_indicators": ["Free TLD", "Apple impersonation"]
+  },
+  {
+    "target": "facebook-login.ga",
+    "type": "Domain",
+    "description": "Fake Facebook login domain",
+    "status": "Phishing",
+    "risk_indicators": ["Free TLD", "Facebook impersonation"]
+  },
+  {
+    "target": "10.0.0.100",
+    "type": "IP Address",
+    "description": "Suspicious internal network IP",
+    "status": "Malware",
+    "risk_indicators": ["Unusual port activity", "Suspicious connections"]
+  },
+  {
+    "target": "paypal-security-update.ml",
+    "type": "Domain",
+    "description": "Fake PayPal security update domain",
+    "status": "Phishing",
+    "risk_indicators": ["Free TLD", "PayPal impersonation"]
+  },
+  {
+    "target": "google-account-recovery.tk",
+    "type": "Domain",
+    "description": "Fake Google account recovery domain",
+    "status": "Phishing",
+    "risk_indicators": ["Free TLD", "Google impersonation"]
+  },
+  {
+    "target": "172.16.0.50",
+    "type": "IP Address",
+    "description": "Suspicious private IP with malware activity",
+    "status": "Malware",
+    "risk_indicators": ["Malware beacon", "Command and control server"]
+  },
+  {
+    "target": "ebay-seller-portal.cf",
+    "type": "Domain",
+    "description": "Fake eBay seller portal",
+    "status": "Phishing",
+    "risk_indicators": ["Free TLD", "eBay impersonation"]
+  },
+  {
+    "target": "netflix-account-verify.gq",
+    "type": "Domain",
+    "description": "Fake Netflix verification domain",
+    "status": "Phishing",
+    "risk_indicators": ["Free TLD", "Netflix impersonation"]
+  },
+  {
+    "target": "172.217.164.110",
+    "type": "IP Address",
+    "description": "Suspicious IP with phishing activity",
+    "status": "Phishing",
+    "risk_indicators": ["Phishing host", "Multiple security warnings"]
+  }
+]
+

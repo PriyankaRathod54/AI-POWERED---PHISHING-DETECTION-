@@ -1,0 +1,3 @@
+@echo off
+echo Starting Phishing Detection System...
+"C:\Users\Priyanka Rathod\Desktop\PythonProject1\.venv\Scripts\python.exe" "C:\Users\Priyanka Rathod\OneDrive\Desktop\MAJOR - PROJECT\Phishing Detection\main.py"

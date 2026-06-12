@@ -1,0 +1,16 @@
+This file represents a suspicious VBScript.
+Filename: download_now.vbs
+File type: VBScript
+Size: 0.08 MB
+WARNING: VBScript can execute malicious code
+Risk Level: High
+Risk Indicators:
+- VBScript format
+- Urgent language in filename
+- Can run system commands
+Recommendations:
+- VBScript files can be dangerous
+- Do not run from unknown sources
+- Review script content first
+- Use antivirus to scan
+

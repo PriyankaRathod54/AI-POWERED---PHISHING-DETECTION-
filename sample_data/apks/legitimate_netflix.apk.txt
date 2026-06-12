@@ -1,0 +1,19 @@
+APK File Information
+Package: com.netflix.mediaclient
+App Name: Netflix
+Version: 8.95.0
+Developer: Netflix, Inc.
+File Size: 52.1 MB
+Status: Legitimate
+Risk Score: 93/100
+
+Permissions:
+- INTERNET
+- ACCESS_NETWORK_STATE
+
+Analysis:
+- Properly signed by Netflix
+- Minimal permissions
+- Legitimate developer
+- Safe to install
+

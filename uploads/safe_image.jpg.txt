@@ -1,0 +1,8 @@
+This is a sample image file.
+JPEG image format.
+Safe image content.
+No embedded scripts or malware.
+File type: JPEG Image
+Size: 3.4 MB
+Status: Safe
+

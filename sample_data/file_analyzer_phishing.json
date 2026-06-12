@@ -1,0 +1,108 @@
+[
+  {
+    "filename": "paypal_verification.exe",
+    "file_type": "Executable",
+    "size_mb": 3.2,
+    "description": "Fake PayPal verification tool",
+    "risk_indicators": ["Executable", "PayPal impersonation", "Verification scam"]
+  },
+  {
+    "filename": "bank_login_keygen.exe",
+    "file_type": "Executable",
+    "size_mb": 2.7,
+    "description": "Bank login keygen (malware)",
+    "risk_indicators": ["Executable", "Bank impersonation", "Keygen"]
+  },
+  {
+    "filename": "amazon_gift_card.exe",
+    "file_type": "Executable",
+    "size_mb": 4.1,
+    "description": "Fake Amazon gift card generator",
+    "risk_indicators": ["Executable", "Amazon impersonation", "Gift card scam"]
+  },
+  {
+    "filename": "microsoft_update_virus.exe",
+    "file_type": "Executable",
+    "size_mb": 5.5,
+    "description": "Malware disguised as Microsoft update",
+    "risk_indicators": ["Executable", "Microsoft impersonation", "Update scam"]
+  },
+  {
+    "filename": "facebook_hack_tool.exe",
+    "file_type": "Executable",
+    "size_mb": 1.8,
+    "description": "Fake Facebook hacking tool",
+    "risk_indicators": ["Executable", "Facebook impersonation", "Hack tool"]
+  },
+  {
+    "filename": "netflix_account_crack.exe",
+    "file_type": "Executable",
+    "size_mb": 2.9,
+    "description": "Fake Netflix account cracker",
+    "risk_indicators": ["Executable", "Netflix impersonation", "Crack tool"]
+  },
+  {
+    "filename": "ebay_seller_tool.exe",
+    "file_type": "Executable",
+    "size_mb": 3.6,
+    "description": "Fake eBay seller tool",
+    "risk_indicators": ["Executable", "eBay impersonation", "Seller scam"]
+  },
+  {
+    "filename": "apple_id_verifier.exe",
+    "file_type": "Executable",
+    "size_mb": 2.4,
+    "description": "Fake Apple ID verification tool",
+    "risk_indicators": ["Executable", "Apple impersonation", "ID verification scam"]
+  },
+  {
+    "filename": "google_drive_hack.exe",
+    "file_type": "Executable",
+    "size_mb": 3.8,
+    "description": "Fake Google Drive hacking tool",
+    "risk_indicators": ["Executable", "Google impersonation", "Hack tool"]
+  },
+  {
+    "filename": "bitcoin_miner_free.exe",
+    "file_type": "Executable",
+    "size_mb": 6.2,
+    "description": "Fake Bitcoin miner (likely malware)",
+    "risk_indicators": ["Executable", "Cryptocurrency scam", "Free tool"]
+  },
+  {
+    "filename": "instagram_follower_bot.exe",
+    "file_type": "Executable",
+    "size_mb": 2.1,
+    "description": "Fake Instagram follower bot",
+    "risk_indicators": ["Executable", "Instagram impersonation", "Bot tool"]
+  },
+  {
+    "filename": "twitter_verified_badge.exe",
+    "file_type": "Executable",
+    "size_mb": 1.9,
+    "description": "Fake Twitter verification tool",
+    "risk_indicators": ["Executable", "Twitter impersonation", "Verification scam"]
+  },
+  {
+    "filename": "linkedin_premium_crack.exe",
+    "file_type": "Executable",
+    "size_mb": 2.6,
+    "description": "Fake LinkedIn premium cracker",
+    "risk_indicators": ["Executable", "LinkedIn impersonation", "Crack tool"]
+  },
+  {
+    "filename": "spotify_premium_free.exe",
+    "file_type": "Executable",
+    "size_mb": 3.4,
+    "description": "Fake Spotify premium tool",
+    "risk_indicators": ["Executable", "Spotify impersonation", "Premium scam"]
+  },
+  {
+    "filename": "youtube_subscriber_bot.exe",
+    "file_type": "Executable",
+    "size_mb": 2.8,
+    "description": "Fake YouTube subscriber bot",
+    "risk_indicators": ["Executable", "YouTube impersonation", "Bot tool"]
+  }
+]
+

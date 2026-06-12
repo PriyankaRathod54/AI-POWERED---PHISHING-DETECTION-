@@ -1,0 +1,11 @@
+This is a sample Excel spreadsheet.
+Contains: Financial data, calculations
+File type: Excel Spreadsheet
+Size: 1.8 MB
+Status: Safe
+No macros detected
+Recommendations:
+- Safe to open
+- Disable macros if prompted
+- Verify data source
+

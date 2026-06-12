@@ -1,0 +1,93 @@
+[
+  {
+    "subject": "Your order has been shipped",
+    "sender": "noreply@amazon.com",
+    "content": "Dear Customer, Your order #123456789 has been shipped. You can track your package using the tracking number provided. Thank you for shopping with us.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Password reset request",
+    "sender": "security@paypal.com",
+    "content": "You requested a password reset. Click the link below to reset your password. If you didn't request this, please ignore this email.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Welcome to our service",
+    "sender": "welcome@github.com",
+    "content": "Thank you for signing up! We're excited to have you on board. Get started by exploring our features.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Invoice #INV-2024-001",
+    "sender": "billing@microsoft.com",
+    "content": "Please find attached your invoice for this month's subscription. Payment is due within 30 days.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Account verification required",
+    "sender": "verify@linkedin.com",
+    "content": "To secure your account, please verify your email address by clicking the verification link below.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Your subscription is expiring soon",
+    "sender": "renewal@netflix.com",
+    "content": "Your Netflix subscription will expire in 7 days. Renew now to continue enjoying unlimited streaming.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Security alert: New device login",
+    "sender": "alerts@google.com",
+    "content": "We noticed a new device signed in to your Google account. If this was you, no action is needed. If not, secure your account immediately.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Payment confirmation",
+    "sender": "payments@stripe.com",
+    "content": "Your payment of $99.99 has been successfully processed. Transaction ID: TXN-123456789.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Your password was changed",
+    "sender": "security@facebook.com",
+    "content": "Your Facebook password was changed on January 15, 2024. If you didn't make this change, secure your account now.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Document shared with you",
+    "sender": "share@dropbox.com",
+    "content": "John Doe shared a document with you. Click here to view and download the file.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Your statement is ready",
+    "sender": "statements@bank.com",
+    "content": "Your monthly account statement is now available. Log in to your online banking to view it.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Meeting invitation: Project Review",
+    "sender": "calendar@company.com",
+    "content": "You have been invited to a meeting on January 20, 2024 at 2:00 PM. Please confirm your attendance.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Your package is out for delivery",
+    "sender": "tracking@ups.com",
+    "content": "Your package is scheduled for delivery today between 10 AM and 2 PM. Track your package in real-time.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Newsletter: Weekly Tech Updates",
+    "sender": "newsletter@techcrunch.com",
+    "content": "This week's top tech stories: AI breakthroughs, startup funding, and industry insights. Read more inside.",
+    "status": "Safe"
+  },
+  {
+    "subject": "Your account has been created",
+    "sender": "support@service.com",
+    "content": "Welcome! Your account has been successfully created. Please complete your profile to get started.",
+    "status": "Safe"
+  }
+]
+
